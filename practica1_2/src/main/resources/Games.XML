@@ -1,0 +1,40 @@
+<juegos>
+    <juego>
+        <titulo>The Elder Scrolls V: Skyrim</titulo>
+        <plataforma>PC</plataforma>
+        <genero>RPG</genero>
+        <año>2011</año>
+        <desarrollador>Bethesda Game Studios</desarrollador>
+        <editor>Bethesda Softworks</editor>
+        <esEdicionEspecial>true</esEdicionEspecial>
+        <estado>Nuevo</estado>
+        <valorEstimado>45.0</valorEstimado>
+        <notas>Incluye mapa de tela y caja metálica</notas>
+    </juego>
+
+    <juego>
+        <titulo>Red Dead Redemption</titulo>
+        <plataforma>PlayStation 3</plataforma>
+        <genero>Acción</genero>
+        <año>2010</año>
+        <desarrollador>Rockstar San Diego</desarrollador>
+        <editor>Rockstar Games</editor>
+        <esEdicionEspecial>false</esEdicionEspecial>
+        <estado>Usado</estado>
+        <valorEstimado>40.0</valorEstimado>
+        <notas>Disco en buen estado, sin manual</notas>
+    </juego>
+
+    <juego>
+        <titulo>The Last of Us</titulo>
+        <plataforma>PlayStation 3</plataforma>
+        <genero>Aventura</genero>
+        <año>2013</año>
+        <desarrollador>Naughty Dog</desarrollador>
+        <editor>Sony Computer Entertainment</editor>
+        <esEdicionEspecial>true</esEdicionEspecial>
+        <estado>Nuevo</estado>
+        <valorEstimado>80.0</valorEstimado>
+        <notas>Incluye banda sonora digital</notas>
+    </juego>
+</juegos>
